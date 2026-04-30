@@ -1,0 +1,46 @@
+💌 Giới thiệu Bot Telegram: Obfuscator PyTi Abi 💌
+Tên Bot: Obfuscator PyTi Abi
+Tác giả: AnhNguyenCoder x Mano x Duy Nhật (Ligga)
+Nền tảng: Telegram
+Mục đích: Bảo vệ mã nguồn Python chống dịch ngược, chống debug, chống crack, và che giấu logic code.
+📘 MÔ TẢ
+🔐 Obfuscator PyTi Abi – Bot Telegram giúp bạn biến mã nguồn Python thành một "mê cung" không thể đọc, anti-debug, không thể giải mã thủ công. Được phát triển dựa trên kỹ thuật obfuscation đa lớp, chống dịch ngược, làm xáo trộn mã nguồn gốc, chống hook thư viện. Dành cho lập trình viên muốn bảo vệ tài sản trí tuệ, (Xin Lưu ý: Không Thể Tuyệt Đối).
+🧩 Tính năng nổi bật
+✅ Anti‑Pycdc & Anti‑Disassembly – Chống mọi công cụ decompiler Python.
+✅ Obfuscate biến, chuỗi, số, hàm, lớp – Biến code của bạn thành vô nghĩa với AI.
+✅ Chống debug & chống hook – Phát hiện và khóa debugger, http-toolkit, http-debug, Fiddler, BurpSuite, Wireshark,...
+✅ Chống hook thư viện requests – Ngăn chặn ghi log URL, ẩn url, header request.
+✅ Anti‑tamper – Nếu file bị sửa, chương trình tự lỗi.
+🧪 Use Case (Khi nào nên dùng?)
+Mục đích Gợi ý
+🔒 Bán tool Python Tránh bị lừa đảo, crack bản quyền
+🧠 Bảo vệ thuật toán Giấu logic xử lý độc quyền
+🧪 Gửi client test Không muốn khách hàng đọc code
+🕵️ Ẩn hành vi network Tránh bị log request API
+🤖 Cách dùng bot
+/start – Xem hướng dẫn và giới thiệu.
+🛡 Obfuscate – Gửi file .py cần obfuscate.
+>> Chọn chế độ:
+Nhẹ – Chỉ ẩn chuỗi và biến.
+Trung bình – Thêm anti‑debug mạnh.
+Nặng – Bật toàn bộ anti + chống hook + làm rối.
+Nhận file đã obfuscate với đuôi obf-<file>.py.
+⚠️ Lưu ý: Code sau khi obfuscate có thể sẽ run chậm hơn 5–10% do lớp bảo vệ. Không áp dụng cho code quá lớn (>1MB).
+🔐 Cam kết bảo mật
+Bot không lưu trữ file của bạn.
+Toàn bộ xử lý trong RAM, xóa sau khi gửi kết quả.
+Không log nội dung code.
+📢 Quảng bá (Telegram Message)
+🔥 BẢO VỆ CODE PYTHON – KHÔNG AI DỊCH NGƯỢC ĐƯỢC 🔥
+🧩 Bot Telegram: @ObfuscatorPyTiAbi
+⚡ Tính năng:
+✅ Làm rối mã nguồn gốc.
+✅ Chống debug, chống hook requests, chống hook urllib, urllib3,...
+📁 Gửi file `.py` → nhận file `obf-<file>.py`
+🚫 Không lưu file – không log – không gian lận.
+📌 Dành cho:
+- Dev bán tool Python
+- Bảo vệ script tự động
+- Ẩn logic xử lý nhạy cảm
+--> Link Bot: t.me/PyTi_Abi_Obfuscator_bot
+👉 Hãy bắt đầu: /start
